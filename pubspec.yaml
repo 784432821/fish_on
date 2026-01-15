@@ -1,0 +1,67 @@
+name: fish_on
+description: "钓鱼助手 - 智能分析钓点，助你钓到更多鱼"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # 状态管理
+  provider: ^6.1.1
+
+  # 图片选择和处理
+  image_picker: ^1.0.7
+  image: ^4.1.7
+
+  # 定位
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+
+  # 地图
+  # amap_flutter_map: ^3.0.0  # 高德地图（需要key）
+
+  # 数据存储
+  sqflite: ^2.3.2
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+
+  # 网络请求
+  http: ^1.2.0
+  dio: ^5.4.0
+
+  # AI模型推理
+  tflite_flutter: ^0.12.1
+
+  # 图片裁剪
+  image_cropper: ^11.0.0
+
+  # 权限管理
+  permission_handler: ^12.0.1
+
+  # 工具类
+  intl: ^0.20.2
+  uuid: ^4.3.3
+  crypto: ^3.0.3
+  ed25519_edwards: ^0.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/
+    - assets/images/
+
+  # fonts:
+  #   - family: CustomFont
+  #     fonts:
+  #       - asset: fonts/CustomFont-Regular.ttf
